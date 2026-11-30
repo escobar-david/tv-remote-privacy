@@ -4,9 +4,9 @@ title: TV Remote – Privacy Policy
 
 # TV Remote – Privacy Policy
 
-*Last updated: November 20, 2026* · [Español más abajo](#es)
+*Last updated: November 30, 2026* · [Español más abajo](#es)
 
-TV Remote ("the app") is an Android app that controls Samsung smart TVs over your home Wi‑Fi.
+TV Remote ("the app") is an Android app that controls Samsung and LG smart TVs over your home Wi‑Fi.
 It is developed by nvodapp ("we"). This policy explains what the app does with your information.
 
 ## The short version
@@ -37,8 +37,9 @@ When you use it, the app sends to your TV, over your local network only:
 - a "wake" signal to turn the TV on.
 
 YouTube searches are carried out by the YouTube app on your TV, under YouTube's own terms and privacy policy.
-To find your TV, the app can check the devices on your Wi‑Fi network for a Samsung TV; it doesn't store or send
-the results anywhere.
+To find your TV, the app can check the devices on your Wi‑Fi network for a Samsung or LG TV; it doesn't store or send
+the results anywhere. On LG TVs, the app also reads the TV's list of inputs (such as HDMI 1) when you press Source,
+only to show it to you; it isn't saved.
 
 ## Microphone and voice
 
@@ -80,9 +81,9 @@ Questions: nvodapp@gmail.com
 
 # Política de privacidad {#es}
 
-*Última actualización: 20 de noviembre de 2026*
+*Última actualización: 30 de noviembre de 2026*
 
-TV Remote ("la app") es una app para Android que controla televisores inteligentes Samsung a través del Wi‑Fi de tu casa.
+TV Remote ("la app") es una app para Android que controla televisores inteligentes Samsung y LG a través del Wi‑Fi de tu casa.
 La desarrolla nvodapp ("nosotros"). Esta política explica qué hace la app con tu información.
 
 ## En resumen
@@ -113,8 +114,9 @@ Cuando la usas, la app envía a tu TV, solo por tu red local:
 - una señal para encender la TV.
 
 Las búsquedas en YouTube las hace la app de YouTube de tu TV, bajo los términos y la política de privacidad de YouTube.
-Para encontrar tu TV, la app puede revisar los dispositivos de tu red Wi‑Fi buscando una TV Samsung; no guarda ni envía
-ese resultado a ninguna parte.
+Para encontrar tu TV, la app puede revisar los dispositivos de tu red Wi‑Fi buscando una TV Samsung o LG; no guarda ni envía
+ese resultado a ninguna parte. En las TV LG, la app también lee la lista de entradas de la TV (como HDMI 1) cuando tocas
+Fuente, solo para mostrártela; no se guarda.
 
 ## Micrófono y voz
 
