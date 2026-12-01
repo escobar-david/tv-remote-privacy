@@ -4,7 +4,7 @@ title: TV Remote – Privacy Policy
 
 # TV Remote – Privacy Policy
 
-*Last updated: November 30, 2026* · [Español más abajo](#es)
+*Last updated: December 1, 2026* · [Español más abajo](#es)
 
 TV Remote ("the app") is an Android app that controls Samsung and LG smart TVs over your home Wi‑Fi.
 It is developed by nvodapp ("we"). This policy explains what the app does with your information.
@@ -40,6 +40,11 @@ YouTube searches are carried out by the YouTube app on your TV, under YouTube's 
 To find your TV, the app can check the devices on your Wi‑Fi network for a Samsung or LG TV; it doesn't store or send
 the results anywhere. On LG TVs, the app also reads the TV's list of inputs (such as HDMI 1) when you press Source,
 only to show it to you; it isn't saved.
+
+## Rating the app
+
+After you have used the app for a while, it may show Google Play's own rating window. That window belongs to
+Google Play: the app doesn't see whether you rate it or what you write, and nothing is sent to us.
 
 ## Microphone and voice
 
@@ -81,7 +86,7 @@ Questions: nvodapp@gmail.com
 
 # Política de privacidad {#es}
 
-*Última actualización: 30 de noviembre de 2026*
+*Última actualización: 1 de diciembre de 2026*
 
 TV Remote ("la app") es una app para Android que controla televisores inteligentes Samsung y LG a través del Wi‑Fi de tu casa.
 La desarrolla nvodapp ("nosotros"). Esta política explica qué hace la app con tu información.
@@ -117,6 +122,11 @@ Las búsquedas en YouTube las hace la app de YouTube de tu TV, bajo los término
 Para encontrar tu TV, la app puede revisar los dispositivos de tu red Wi‑Fi buscando una TV Samsung o LG; no guarda ni envía
 ese resultado a ninguna parte. En las TV LG, la app también lee la lista de entradas de la TV (como HDMI 1) cuando tocas
 Fuente, solo para mostrártela; no se guarda.
+
+## Calificar la app
+
+Después de que hayas usado la app un tiempo, puede aparecer la ventana de calificación de Google Play. Esa ventana
+es de Google Play: la app no ve si la calificas ni lo que escribes, y no se nos envía nada.
 
 ## Micrófono y voz
 
